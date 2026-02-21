@@ -1,0 +1,20 @@
+#1. ubuntu
+
+nano litzy.sh
+
+
+
+#2. Notes
+
+
+#!/bin/bash
+
+
+cd ~
+
+
+mkdir -p practice_folder
+
+
+touch practice_folder/noteslitzy2.txt
+
